@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Churrasco de ano novo</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--red:light-dark(#b3142a,#7d1022);--cloth:light-dark(#fff,#1e0c10);--chk:light-dark(#d4293f55,#a51c3340);--col:light-dark(#fff1f0,#32151b);--card:light-dark(#fff,#48222a);--ink:light-dark(#2c0c12,#ffeceb);--soft:light-dark(#74434b,#dcaeb3);--line:light-dark(#e6bfc2,#6e3a43);--mus:#ffc928}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--col);color:var(--ink);font:16px/1.45 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+.in{max-width:1240px;margin:auto;padding-inline:16px}
+button,input,textarea,select{font:inherit;color:inherit}
+button,.btn{min-height:44px;padding:8px 16px;border:0;border-radius:8px;background:var(--mus);color:#2c0c12;font-weight:700;cursor:pointer}
+button.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--mus);outline-offset:2px;box-shadow:0 0 0 2px #2c0c12}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{background:var(--red);color:#fff;padding-block:24px 26px}
+header .top{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:end;justify-content:space-between}
+h1{font-size:clamp(32px,5vw,48px)}
+header p{margin:6px 0 0}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+#esp{position:relative;display:flex;align-items:center;gap:4px;height:58px;margin-top:18px;padding:0 24px 0 62px}
+#esp::before{content:"";position:absolute;left:0;right:0;top:27px;height:4px;background:#f3dfe0;clip-path:polygon(0 0,98% 0,100% 50%,98% 100%,0 100%)}
+#esp::after{content:"";position:absolute;left:0;top:20px;width:50px;height:18px;border-radius:9px;background:#5a2a17;box-shadow:inset 0 5px 0 #7c4024}
+#esp i{position:relative;flex:1;max-width:70px;height:40px;border-radius:12px 15px 11px 16px;border:2px dashed #ffffff90;background:var(--red)}
+#esp i.ok{height:46px;border:0;background:#6b2f18;box-shadow:inset 0 9px 0 #a4532b,inset 0 -7px 0 #451a0d}
+#esp i.ok:nth-child(3n){background:#d9772b;box-shadow:inset 0 9px 0 #f2a04f,inset 0 -7px 0 #a24f14}
+</style>
+<header><div class="in">
+<div class="top"><div><h1>Churrasco de ano novo</h1><p><span id="prog" aria-live="polite">Carregando o quadro…</span></p></div>
+<div class="acts"><button id="copiar" class="alt" disabled>Copiar resumo</button></div></div>
+<div id="esp" aria-hidden="true"></div>
+</div></header>
+
+<style>
+#mesa{background:linear-gradient(90deg,var(--chk) 50%,transparent 50%) 0 0/48px 48px,linear-gradient(var(--chk) 50%,transparent 50%) 0 0/48px 48px,var(--cloth);padding-block:24px 30px}
+#msg{background:var(--card);border-radius:10px;padding:14px 16px;margin:0 0 16px}
+#quadro{display:flex;gap:14px;align-items:flex-start;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:16px;padding-bottom:12px}
+.col{flex:1 0 240px;max-width:400px;background:var(--col);border-radius:12px;padding:14px 10px 12px;scroll-snap-align:start;box-shadow:0 3px 0 #2c0c1230}
+.col.over{outline:3px solid var(--mus)}
+.col h2{font-size:18px;display:flex;justify-content:space-between;gap:8px;padding:0 4px 12px}
+.col h2 button{flex:1;min-height:32px;margin:-4px 0;padding:4px;background:none;color:inherit;text-align:left;font:inherit;overflow-wrap:anywhere}
+.mais{width:100%;margin-top:10px;background:transparent;color:inherit;text-align:left;padding-inline:8px}.mais:hover{background:var(--card)}
+.nl{flex:0 0 170px;scroll-snap-align:start}.nl .mais{margin:0;background:var(--col)}.nl:has(form){flex-basis:260px;background:var(--col);border-radius:12px;padding:10px}
+.il input{display:block;width:100%;min-height:44px;padding:9px 11px;border:1px solid var(--soft);border-radius:8px;background:var(--card)}
+.list+.il{margin-top:10px}.il div{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.il button{padding-inline:12px;font-size:15px}.il p{margin:8px 0 0;font-size:15px;color:var(--soft)}
+.col h2 span{font:700 16px Figtree,sans-serif}
+.list{display:grid;gap:10px;min-height:56px}
+.vazio{margin:0;padding:12px 4px;color:var(--soft)}
+.card{background:var(--card);border-radius:9px;padding:12px;box-shadow:0 1px 3px #2c0c1238;overflow-wrap:anywhere}
+.card[draggable=true]{cursor:grab}.card.drag{opacity:.4}
+.card.antes{box-shadow:0 -4px 0 var(--mus)}
+.card h3{margin:0;font-size:17px;line-height:1.25}
+.card p{margin:4px 0 0}.card .q{font-weight:700;font-size:20px;line-height:1.2}
+.card .e{font-size:15px;font-weight:600}.col .soma{margin:-8px 4px 12px;font-size:15px;color:var(--soft)}
+.card .n{color:var(--soft);font-size:15px;white-space:pre-line}
+.card .w{display:inline-block;background:var(--mus);color:#2c0c12;border-radius:6px;padding:1px 8px;font-weight:600;font-size:14px}
+.card label{display:flex;gap:10px;align-items:center;min-height:36px;font-size:15px}
+.card ul{list-style:none;margin:6px 0 0;padding:0}
+input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:#b3142a}
+.card label:has(:checked){text-decoration:line-through;color:var(--soft)}
+.card .b{display:flex;gap:6px;margin-top:8px}
+.card .b button{flex:1;padding:6px 8px;font-size:15px}
+.card .b .vt.vt{flex:1;padding-inline:8px}
+.card .b .alt{flex:none;padding-inline:14px;box-shadow:inset 0 0 0 1px var(--line)}
+</style>
+<style>
+#barraed{background:var(--mus);color:#2c0c12;padding-block:12px}#barraed .in{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}#barraed p{flex:1 1 280px;margin:0}
+#barraed button{background:#2c0c12;color:#fff}#barraed .alt{background:transparent;color:inherit}
+</style>
+<div id="barraed" hidden><div class="in"><p><b>Modo de edição.</b> <span id="est">Sem mudanças a enviar.</span></p><button id="baixa">Baixar dados.json</button><button id="descarta" class="alt">Descartar rascunho</button></div></div>
+<main id="mesa"><div class="in"><p id="msg" role="status">Carregando os itens…</p><div id="quadro" hidden></div></div></main>
+
+<style>
+#bal{background:var(--red);color:#fff;padding-block:34px 40px}#bal h2{font-size:30px}
+#cx{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 28px;margin:16px 0}
+#cx b{display:block;font-size:clamp(22px,2.6vw,29px);line-height:1.15;font-variant-numeric:tabular-nums}#cx .s b{color:var(--mus)}
+#barra{display:flex;height:22px;border-radius:11px;background:#ffffff38;overflow:hidden}#barra i{display:block;height:100%;background:var(--mus)}#barra i+i{background:#ffc92880;border-left:2px solid var(--red)}
+#bt{margin:8px 0 22px}
+#gente{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:8px 14px}
+#gente li{display:flex;align-items:center;gap:8px;background:var(--card);color:var(--ink);border-radius:9px;padding:4px 4px 4px 12px}
+#gente label{flex:1;display:flex;align-items:center;gap:10px;min-height:48px;cursor:pointer}
+#gente label span{flex:1;font-weight:600;overflow-wrap:anywhere}#gente small{font-size:14px;color:var(--soft);display:block;font-weight:400}
+#gente .v{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+#gente .dev{box-shadow:inset 0 0 0 3px var(--mus)}
+#gente button{background:none;color:inherit;padding:8px 10px;font-size:15px;text-decoration:underline}
+#addp{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:end}#addp label{flex:1 1 130px;max-width:260px;font-weight:600}
+#addp input{display:block;width:100%;min-height:44px;margin-top:4px;padding:9px 11px;border:0;border-radius:8px;background:var(--card);color:var(--ink);font-weight:400}
+</style>
+<section id="bal"><div class="in"><h2>Balanço</h2><div id="cx"></div><div id="barra" aria-hidden="true"><i style="width:0"></i><i style="width:0"></i></div><p id="bt"></p>
+<ol id="gente"></ol>
+<form id="addp" autocomplete="off" hidden><label>Nome<input id="a-nome" maxlength="40" required></label><label>Valor (R$)<input id="a-valor" inputmode="decimal"></label><button>Adicionar pessoa</button></form>
+</div></section>
+
+<style>
+#notas{padding-block:34px 54px}
+#notas .top{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+#notas h2{font-size:30px}
+#tot{display:flex;flex-wrap:wrap;gap:6px 36px;margin:14px 0 20px}
+#tot b{display:block;font-size:32px;line-height:1.1;font-variant-numeric:tabular-nums}
+#lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px}
+.nota{background:var(--card);padding:16px 16px 22px;overflow-wrap:anywhere;clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),95% 100%,90% calc(100% - 8px),85% 100%,80% calc(100% - 8px),75% 100%,70% calc(100% - 8px),65% 100%,60% calc(100% - 8px),55% 100%,50% calc(100% - 8px),45% 100%,40% calc(100% - 8px),35% 100%,30% calc(100% - 8px),25% 100%,20% calc(100% - 8px),15% 100%,10% calc(100% - 8px),5% 100%,0 calc(100% - 8px))}
+.nota h3{margin:0;font-size:18px}.nota p{margin:4px 0}
+.nota .v{font-size:26px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
+.nota .n{color:var(--soft);font-size:15px}
+.nota .f{display:block;width:100%;height:150px;padding:0;margin:10px 0;background:var(--col);border-radius:6px;overflow:hidden}
+.nota .f img{width:100%;height:100%;object-fit:cover;display:block}
+.nota .falta{display:grid;place-items:center;height:80px;margin:10px 0;border:2px dashed var(--line);border-radius:6px;color:var(--soft);font-size:15px}
+.nota a{color:inherit;font-weight:700;display:block;padding:10px 0}
+.nota .alt{width:100%;box-shadow:inset 0 0 0 1px var(--line)}
+</style>
+<section id="notas"><div class="in">
+<div class="top"><h2>Notinhas</h2><button id="novanota" hidden>Adicionar notinha</button></div>
+<div id="tot"></div><div id="lista"></div>
+</div></section>
+
+<style>
+dialog{border:0;border-radius:14px;padding:20px;width:min(480px,calc(100% - 24px));max-height:92%;overflow:auto;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#2c0c12b0}
+dialog h2{font-size:22px;margin-bottom:12px}
+dialog label{display:block;font-weight:600;margin-top:12px}
+dialog :is(input,textarea,select){display:block;width:100%;min-height:44px;margin-top:4px;padding:9px 11px;border:1px solid var(--soft);border-radius:8px;background:var(--col);font-weight:400}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pe{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.pe .del{margin-left:auto}
+.err{color:light-dark(#a10d22,#ffb3b9);font-weight:600;margin:12px 0 0}
+#dfoto{width:min(900px,calc(100% - 24px))}#dfoto img{display:block;max-width:100%;margin:0 auto 14px}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);background:#2c0c12;color:#fff;padding:12px 18px;border-radius:10px;box-shadow:0 0 0 2px var(--mus);z-index:5}
+</style>
+<dialog id="dcard" aria-labelledby="ct"><form id="fcard" autocomplete="off"><h2 id="ct">Item</h2>
+<label>Item<input id="c-titulo" required maxlength="80"></label>
+<div class="duo"><label>Quantidade<input id="c-qtd" maxlength="40" placeholder="ex.: 2 kg"></label><label>Quem cuida<input id="c-quem" maxlength="40"></label></div>
+<div class="duo"><label>Lista<select id="c-col"></select></label><label>Estimativa (R$)<input id="c-est" inputmode="decimal" placeholder="0,00"></label></div>
+<label>Observação<textarea id="c-obs" rows="2" maxlength="500"></textarea></label>
+<label>Lista de itens, um por linha<textarea id="c-itens" rows="3" maxlength="1500"></textarea></label>
+<p class="err" role="alert"></p>
+<div class="pe"><button type="submit">Salvar</button><button type="button" class="alt fecha">Cancelar</button><button type="button" class="alt del">Excluir</button></div></form></dialog>
+
+<dialog id="dnota" aria-labelledby="nt"><form id="fnota" autocomplete="off"><h2 id="nt">Notinha</h2>
+<label>O que foi comprado<input id="n-titulo" required maxlength="80"></label>
+<div class="duo"><label>Valor (R$)<input id="n-valor" inputmode="decimal" placeholder="0,00"></label><label>Data<input id="n-data" type="date"></label></div>
+<div class="duo"><label>Loja<input id="n-loja" maxlength="60"></label><label>Quem pagou<input id="n-quem" maxlength="40"></label></div>
+<label id="lfoto">Foto da notinha<input id="n-foto" type="file" accept="image/*"></label>
+<p id="sfoto" hidden>Para anexar fotos, é preciso ter permissão de editor nesta página.</p>
+<p class="err" role="alert"></p>
+<div class="pe"><button type="submit">Salvar</button><button type="button" class="alt fecha">Cancelar</button><button type="button" class="alt del">Excluir</button></div></form></dialog>
+
+<dialog id="dpes" aria-labelledby="pt"><form id="fpes" autocomplete="off"><h2 id="pt">Pessoa</h2>
+<label>Nome<input id="p-nome" required maxlength="40"></label>
+<div class="duo"><label>Valor (R$)<input id="p-valor" inputmode="decimal"></label><label>Já pagou?<select id="p-pago"><option value="1">Sim</option><option value="">Ainda não</option></select></label></div>
+<p class="err" role="alert"></p>
+<div class="pe"><button type="submit">Salvar</button><button type="button" class="alt fecha">Cancelar</button><button type="button" class="alt del">Excluir</button></div></form></dialog>
+
+<dialog id="dfoto" aria-label="Foto da notinha"><img alt="Foto da notinha"><button type="button" class="fecha">Fechar</button></dialog>
+<div id="toast" role="status" hidden></div>
+
+<script>
+/* Versão para site estático: lê dados.json e, com #editar no endereço, guarda as mudanças neste navegador até você baixar o novo dados.json. */
+{
+const edit=location.hash==='#editar',K='churrasco-rascunho',NOMES=['itens','notas','pessoas','listas'],ouve={};let S=null,rasc=false;
+addEventListener('hashchange',()=>location.reload());
+const el=i=>document.getElementById(i);
+const status=()=>{el('est').textContent=rasc?'Há mudanças só neste navegador. Baixe o dados.json e envie ao GitHub para todos verem.':'Sem mudanças a enviar.';el('descarta').disabled=!rasc};
+const carrega=(async()=>{
+  const r=await fetch('dados.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('dados');
+  S=await r.json();
+  if(edit){try{const l=JSON.parse(localStorage.getItem(K)||'null');if(l&&l.atualizado>S.atualizado){S=l;rasc=true}}catch{}
+    el('barraed').hidden=false;status()}
+  for(const n of NOMES)S[n]??={};
+})();
+carrega.catch(()=>{});
+const emite=n=>(ouve[n]||[]).forEach(f=>f({empty:!Object.keys(S[n]).length,metadata:{fromCache:false},docs:Object.entries(S[n]).map(([id,d])=>({id,data:()=>structuredClone(d)}))}));
+const muda=async(n,f)=>{
+  if(!edit)throw{code:'invalid_argument'};
+  const novo=structuredClone(S);f(novo[n]);novo.atualizado=Date.now();
+  try{localStorage.setItem(K,JSON.stringify(novo))}catch{throw{code:'quota_exceeded'}}
+  S=novo;rasc=true;status();emite(n);
+};
+const doc=p=>{const[n,id]=p.split('/');return{id,set:d=>muda(n,o=>{o[id]=d}),update:d=>muda(n,o=>{o[id]={...o[id],...d}}),delete:()=>muda(n,o=>{delete o[id]})}};
+const db={doc,collection:n=>({doc:()=>doc(n+'/'+Date.now().toString(36)+Math.random().toString(36).slice(2,8)),onSnapshot:f=>{(ouve[n]??=[]).push(f);emite(n)}})};
+const assets={upload:b=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok({id:r.result});r.onerror=()=>no(Error('Tente de novo.'));r.readAsDataURL(b)}),delete:async()=>{}};
+window.claude={use:async n=>{await carrega;return n==='db'?db:n==='user'?{can:async()=>edit}:n==='assets'&&edit?assets:null}};
+el('baixa').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(S,null,1)],{type:'application/json'}));a.href=u;a.download='dados.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),5000)};
+el('descarta').onclick=e=>{const b=e.target;if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Confirmar descarte';return}localStorage.removeItem(K);location.reload()};
+}
+</script>
+<script>{
+const $=i=>document.getElementById(i),COTA=90;
+const BASE=[['comprar','Comprar no mercado','Nada para comprar.'],['decidir','Decidir','Tudo decidido.'],['alguem','Com alguém','Ninguém com tarefa pendente.'],['pronto','Comprado e pronto','O que for comprado aparece aqui.']];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const real=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const num=v=>typeof v==='number'&&isFinite(v);
+let COLS=BASE,listas=null,pessoas=null,inl=null;
+const montaCols=()=>{const m=new Map(listas.map(l=>[l.id,l]));COLS=[...BASE.map(b=>[b[0],m.get(b[0])?.nome||b[1],b[2]]),...listas.filter(l=>!BASE.some(b=>b[0]===l.id)).sort((a,b)=>(a.ordem||0)-(b.ordem||0)).map(l=>[l.id,l.nome,'Lista vazia.'])]};
+const prev=l=>l.reduce((s,c)=>s+(num(c.est)?c.est:0),0);
+const colOf=c=>COLS.some(x=>x[0]===c.col)?c.col:'comprar';
+const il=(k,ph,bt,extra='')=>`<form class="il" data-il="${esc(k)}"><input id="inl" data-k="inl" maxlength="80" aria-label="${ph}" placeholder="${ph}" value="${esc(inl.v)}"><div><button>${bt}</button><button type="button" class="alt" data-x="fecha">Cancelar</button></div>${extra}</form>`;
+const idOk=i=>typeof i==='string'&&/^data:image\/(jpeg|png|webp);base64,[\w+/=]+$/.test(i);
+let db=null,assets=null,edita=false,cards=null,notas=null,drag=null,adiado=false,aberto=null,pend=null,tt;
+
+const toast=m=>{$('toast').textContent=m;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,4500)};
+const aviso=m=>{$('msg').textContent=m;$('msg').hidden=!m};
+const falha=e=>e?.code==='invalid_argument'?'Você só pode ver este quadro. Peça permissão de edição a quem criou.':e?.code==='quota_exceeded'?'O espaço deste navegador acabou. Baixe o dados.json, envie ao GitHub e descarte o rascunho.':'Não foi possível salvar. Verifique a conexão e tente de novo.';
+const grava=async f=>{try{return await f()}catch(e){if(e?.code!=='unavailable')throw e;await new Promise(r=>setTimeout(r,500+Math.random()*700));return f()}};
+const da=col=>cards.filter(c=>colOf(c)===col).sort((a,b)=>(a.ordem||0)-(b.ordem||0));
+const itens=c=>Array.isArray(c.itens)?c.itens.filter(x=>x&&typeof x==='object'):[];
+
+function quadro(){
+  if(!cards||!listas)return;
+  if(drag){adiado=true;return}
+  const at=document.activeElement,foco=at?.dataset?.k,sel=foco==='inl'?[at.selectionStart,at.selectionEnd]:null,rol=$('quadro').scrollLeft;
+  $('quadro').hidden=false;
+  $('quadro').innerHTML=COLS.map(([k,nome,vz])=>{const l=da(k),e=esc(k),fixa=BASE.some(b=>b[0]===k);return `<section class="col" data-col="${e}">${inl?.k==='ren:'+k?il(inl.k,'Nome da lista','Salvar',fixa?'':l.length?'<p>Para excluir a lista, tire os cartões dela antes.</p>':'<div><button type="button" class="alt" data-x="exclui">Excluir lista</button></div>')+'<br>':`<h2>${edita?`<button data-x="ren:${e}" data-k="ren-${e}" title="Renomear lista">${esc(nome)}</button>`:esc(nome)}<span>${l.length}</span></h2>`}${k!=='pronto'&&prev(l)?`<p class="soma">Estimativa da lista: ${real(prev(l))}</p>`:''}<div class="list">${l.map(c=>{const id=esc(c.id);return `<article class="card" data-id="${id}" draggable="${edita}"><h3>${esc(c.titulo)}</h3>${c.qtd?`<p class="q">${esc(c.qtd)}</p>`:''}${num(c.est)?`<p class="e">Estimativa ${real(c.est)}</p>`:''}${c.quem?`<p><span class="w">${esc(c.quem)}</span></p>`:''}${c.obs?`<p class="n">${esc(c.obs)}</p>`:''}${itens(c).length?`<ul>${itens(c).map((x,i)=>`<li><label><input type="checkbox" data-k="${id}-i${i}" data-i="${i}" ${x.ok?'checked':''} ${edita?'':'disabled'}>${esc(x.t)}</label></li>`).join('')}</ul>`:''}${edita?`<div class="b">${k==='pronto'?`<button class="alt vt" data-k="${id}-vt" data-a="vt">Voltar a pendente</button>`:`<button data-k="${id}-ok" data-a="ok">${k==='comprar'?'Comprei':'Resolvido'}</button>`}<button class="alt" data-k="${id}-ed" data-a="ed" aria-label="Editar ${esc(c.titulo)}">Editar</button></div>`:''}</article>`}).join('')||`<p class="vazio">${vz}</p>`}</div>${!edita?'':inl?.k==='card:'+k?il(inl.k,'Nome do cartão','Adicionar'):`<button class="mais" data-x="card:${e}" data-k="mais-${e}">+ Adicionar cartão</button>`}</section>`}).join('')+(edita?`<div class="nl">${inl?.k==='lista'?il('lista','Nome da lista','Criar lista'):'<button class="mais" data-x="lista" data-k="nl">+ Nova lista</button>'}</div>`:'');
+  if(foco)document.querySelector(`[data-k="${CSS.escape(foco)}"]`)?.focus({preventScroll:true});
+  if(sel&&$('inl'))$('inl').setSelectionRange(...sel);
+  $('quadro').scrollLeft=rol;
+  const ok=da('pronto').length;
+  $('prog').textContent=(pessoas?.length?pessoas.length+' pessoas. ':'')+(cards.length?`${ok} de ${cards.length} itens prontos.`:'O quadro está vazio.');
+  $('esp').innerHTML=cards.map((_,i)=>`<i class="${i<ok?'ok':''}"></i>`).join('');
+  $('copiar').disabled=false;balanco();
+}
+const dia=d=>/^\d{4}-\d\d-\d\d$/.test(d||'')?d.split('-').reverse().join('/'):'';
+function recibos(){
+  if(!notas)return;
+  const com=notas.filter(n=>num(n.valor)),t=com.reduce((s,n)=>s+n.valor,0),f=notas.length-com.length;
+  $('tot').innerHTML=f?`<div>${f>1?f+' notinhas estão sem valor e ainda não entram':'1 notinha está sem valor e ainda não entra'} no gasto do balanço.</div>`:'';balanco();
+  $('lista').innerHTML=[...notas].sort((a,b)=>(a.criado||0)-(b.criado||0)).map(n=>`<article class="nota" data-id="${esc(n.id)}"><h3>${esc(n.titulo)}</h3><p class="v">${num(n.valor)?real(n.valor):'Sem valor'}</p>${n.quem?`<p>Pago por ${esc(n.quem)}</p>`:''}<p class="n">${[n.loja,dia(n.data)].filter(Boolean).map(esc).join(', ')}</p>${!idOk(n.foto)?'<div class="falta">Sem foto ainda</div>':n.pdf?`<a href="#" target="_blank" rel="noopener">Abrir PDF da notinha</a>`:`<button class="f" data-a="ver" aria-label="Ampliar foto de ${esc(n.titulo)}"><img loading="lazy" alt="" src="${esc(n.foto)}"></button>`}${edita?`<button class="alt" data-a="ed">Editar</button>`:''}</article>`).join('')||'<p>Nenhuma notinha ainda.</p>';
+}
+
+function balanco(){
+  if(!pessoas||!notas||!cards||!listas)return;
+  const foco=document.activeElement?.dataset?.k,soma=l=>l.reduce((s,p)=>s+(num(p.valor)?p.valor:0),0);
+  const pg=pessoas.filter(p=>p.pago),dv=pessoas.filter(p=>!p.pago),a=soma(pg),d=soma(dv),g=soma(notas),s=Math.round((a-g)*100)/100,e=prev(cards.filter(c=>colOf(c)!=='pronto')),ep=prev(da('pronto')),z=Math.round((s-e)*100)/100,sv=notas.filter(n=>!num(n.valor)).length;
+  $('cx').innerHTML=`<div><b>${real(a)}</b>arrecadado, ${pg.length} de ${pessoas.length} pagaram</div><div><b>${real(g)}</b>gasto nas notinhas</div><div><b>${real(Math.abs(s))}</b>${s<0?'faltando em caixa':'em caixa hoje'}</div><div><b>${real(e)}</b>estimado para o que falta</div><div class="s"><b>${real(Math.abs(z))}</b>${z<0?'deve faltar no fim':'deve sobrar no fim'}</div><div><b>${real(d)}</b>a receber, fora da conta</div>`;
+  const w=a?Math.min(100,g/a*100):g?100:0;$('barra').children[0].style.width=w+'%';$('barra').children[1].style.width=(a?Math.min(100-w,e/a*100):0)+'%';
+  $('bt').textContent=[a&&`Gasto mais estimativa usam ${Math.round((g+e)/a*100)}% do arrecadado.`,sv&&`Atenção: ${sv>1?sv+' notinhas estão':'1 notinha está'} sem valor, então a sobra real é menor.`,ep&&`Itens já comprados tinham estimativa de ${real(ep)}: confira se as notinhas deles foram lançadas.`].filter(Boolean).join(' ');
+  $('gente').innerHTML=[...pessoas].sort((x,y)=>(x.ordem||0)-(y.ordem||0)).map(p=>{const i=esc(p.id);return `<li data-id="${i}" class="${p.pago?'':'dev'}"><label><input type="checkbox" data-k="pg-${i}" ${p.pago?'checked':''} ${edita?'':'disabled'}><span>${esc(p.nome)}<small>${p.pago?'Pagou':'Falta pagar'}</small></span><span class="v" style="flex:none">${num(p.valor)?real(p.valor):'Sem valor'}</span></label>${edita?`<button data-k="pe-${i}" aria-label="Editar ${esc(p.nome)}">Editar</button>`:''}</li>`}).join('')||'<li><p>Ninguém na lista ainda.</p></li>';
+  if(foco?.startsWith('p'))document.querySelector(`[data-k="${CSS.escape(foco)}"]`)?.focus({preventScroll:true});
+}
+$('gente').addEventListener('change',async e=>{const id=e.target.closest('li').dataset.id,v=e.target.checked;try{await grava(()=>db.doc('pessoas/'+id).update({pago:v}))}catch(x){e.target.checked=!v;toast(falha(x))}});
+$('gente').addEventListener('click',e=>{const b=e.target.closest('button');if(b)abrePessoa(b.closest('li').dataset.id)});
+$('addp').addEventListener('submit',async e=>{e.preventDefault();const n=$('a-nome').value.trim(),b=e.target.querySelector('button');if(!n||!pessoas)return;b.disabled=true;
+  try{const valor=lerValor($('a-valor').value),r=db.collection('pessoas').doc();await grava(()=>r.set({nome:n,valor:valor??COTA,pago:false,ordem:Math.max(0,...pessoas.map(p=>p.ordem||0))+1}));$('a-nome').value='';$('a-nome').focus()}catch(x){toast(x?.aviso||falha(x))}b.disabled=false});
+
+/* criar direto no quadro */
+const abreInl=(k,v='')=>{inl=k?{k,v}:null;quadro();const f=$('inl');if(f){f.focus({preventScroll:true});f.select();f.closest('form').scrollIntoView({block:'nearest',inline:'nearest'})}};
+$('quadro').addEventListener('input',e=>{if(e.target.id==='inl'&&inl)inl.v=e.target.value});
+$('quadro').addEventListener('keydown',e=>{if(e.target.id==='inl'&&e.key==='Escape')abreInl(null)});
+$('quadro').addEventListener('click',async e=>{
+  const x=e.target.closest('[data-x]')?.dataset.x;if(!x)return;
+  if(x==='fecha')return abreInl(null);
+  if(x==='exclui'){const id=inl.k.slice(4);if(da(id).length)return;inl=null;try{await grava(()=>db.doc('listas/'+id).delete())}catch(er){toast(falha(er));quadro()}return}
+  abreInl(x,x.startsWith('ren:')?COLS.find(c=>c[0]===x.slice(4))?.[1]:'');
+});
+$('quadro').addEventListener('submit',async e=>{
+  e.preventDefault();if(!inl)return;const{k}=inl,t=inl.v.trim();if(!t)return $('inl').focus();
+  let f;
+  if(k.startsWith('card:')){const col=k.slice(5),r=db.collection('itens').doc(),v={titulo:t,qtd:'',quem:'',obs:'',itens:[],col,ordem:fim(col)};f=()=>r.set(v);abreInl(k)}
+  else if(k==='lista'){const r=db.collection('listas').doc();f=()=>r.set({nome:t,ordem:Date.now()});abreInl(null)}
+  else{const id=k.slice(4),o=listas.find(l=>l.id===id)?.ordem||0;f=()=>db.doc('listas/'+id).set({nome:t,ordem:o});abreInl(null)}
+  try{await grava(f)}catch(x){abreInl(k,t);toast(falha(x))}
+});
+
+/* mover */
+const fim=col=>Math.max(0,...da(col).map(c=>c.ordem||0))+1000;
+async function move(id,col,ordem){
+  const c=cards.find(x=>x.id===id),v={col,ordem};if(col==='pronto'&&c&&colOf(c)!=='pronto')v.antes=colOf(c);
+  try{await grava(()=>db.doc('itens/'+id).update(v))}catch(e){toast(falha(e))}
+}
+$('quadro').addEventListener('click',e=>{
+  const b=e.target.closest('[data-a]');if(!b)return;
+  const id=b.closest('.card').dataset.id;
+  if(b.dataset.a==='ed')abreCard(id);else{const c=cards.find(x=>x.id===id),o=c.antes||id.match(/^(decidir|alguem)\d+$/)?.[1],p=b.dataset.a!=='vt'?'pronto':o!=='pronto'&&COLS.some(x=>x[0]===o)?o:'comprar';b.disabled=true;p==='pronto'&&num(c.est)&&toast('Quando terminar as compras, lance a notinha para o gasto entrar no balanço.');move(id,p,fim(p)).then(()=>b.disabled=false)}
+});
+$('quadro').addEventListener('change',async e=>{
+  const i=e.target.dataset.i;if(i===undefined)return;
+  const c=cards.find(x=>x.id===e.target.closest('.card').dataset.id);if(!c)return;
+  const l=itens(c).map((x,j)=>({t:x.t,ok:j==i?e.target.checked:!!x.ok}));
+  try{await grava(()=>db.doc('itens/'+c.id).update({itens:l}))}catch(x){e.target.checked=!e.target.checked;toast(falha(x))}
+});
+const limpa=()=>document.querySelectorAll('.over,.antes').forEach(x=>x.classList.remove('over','antes'));
+const alvo=e=>{const col=e.target.closest?.('.col');if(!col)return null;const antes=[...col.querySelectorAll('.card:not(.drag)')].find(c=>{const r=c.getBoundingClientRect();return e.clientY<r.top+r.height/2});return{col,antes}};
+$('quadro').addEventListener('dragstart',e=>{const c=e.target.closest?.('.card');if(!c||!edita)return;drag=c.dataset.id;e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/plain',drag);setTimeout(()=>c.classList.add('drag'))});
+$('quadro').addEventListener('dragover',e=>{if(!drag)return;const a=alvo(e);limpa();if(!a)return;e.preventDefault();a.col.classList.add('over');a.antes?.classList.add('antes')});
+$('quadro').addEventListener('drop',e=>{
+  if(!drag)return;e.preventDefault();const a=alvo(e);if(!a)return;
+  const col=a.col.dataset.col,l=da(col).filter(c=>c.id!==drag),i=a.antes?l.findIndex(c=>c.id===a.antes.dataset.id):-1;
+  let o;if(i<0)o=l.length?(l[l.length-1].ordem||0)+1000:1000;else{const p=l[i].ordem||0,q=i?l[i-1].ordem||0:p-2000;o=(p+q)/2}
+  move(drag,col,o);
+});
+document.addEventListener('dragend',()=>{if(!drag)return;drag=null;limpa();document.querySelectorAll('.drag').forEach(x=>x.classList.remove('drag'));if(adiado){adiado=false;quadro()}});
+
+/* formulários */
+const FC=['titulo','qtd','quem','col','est','obs','itens'],FN=['titulo','valor','data','loja','quem'],FP=['nome','valor','pago'],T={c:['dcard',FC,'itens/'],n:['dnota',FN,'notas/'],p:['dpes',FP,'pessoas/']};
+function abre(tipo,id,nome,vals){
+  const d=$(T[tipo][0]);aberto={tipo,id};
+  for(const k in vals)$(tipo+'-'+k).value=vals[k]??'';
+  d.querySelector('h2').textContent=nome;d.querySelector('.err').textContent='';
+  const x=d.querySelector('.del');x.hidden=!id;x.textContent='Excluir';x.dataset.ok='';
+  d.querySelectorAll('button').forEach(b=>b.disabled=false);
+  if(!d.open)d.showModal();
+}
+function abreCard(id){const c=id?cards.find(x=>x.id===id):{col:'comprar'};if(!c)return;
+  $('c-col').innerHTML=COLS.map(c=>`<option value="${esc(c[0])}">${esc(c[1])}</option>`).join('');
+  abre('c',id,id?'Editar item':'Novo item',{titulo:c.titulo,qtd:c.qtd,quem:c.quem,col:colOf(c),est:num(c.est)?c.est.toFixed(2).replace('.',','):'',obs:c.obs,itens:itens(c).map(x=>x.t).join('\n')})}
+function abreNota(id){const n=id?notas.find(x=>x.id===id):{};if(!n)return;
+  $('n-foto').value='';$('lfoto').hidden=!assets;$('sfoto').hidden=!!assets;
+  abre('n',id,id?'Editar notinha':'Nova notinha',{titulo:n.titulo,valor:num(n.valor)?n.valor.toFixed(2).replace('.',','):'',data:n.data,loja:n.loja,quem:n.quem})}
+function abrePessoa(id){const p=pessoas.find(x=>x.id===id);if(p)abre('p',id,'Editar pessoa',{nome:p.nome,valor:num(p.valor)?p.valor.toFixed(2).replace('.',','):'',pago:p.pago?'1':''})}
+$('fpes').addEventListener('submit',e=>{e.preventDefault();if(!aberto)return;const id=aberto.id;salva($('dpes'),async()=>{const nome=$('p-nome').value.trim();if(!nome)throw{aviso:'Escreva o nome.'};const v={nome,valor:lerValor($('p-valor').value),pago:!!$('p-pago').value};await grava(()=>db.doc('pessoas/'+id).update(v))})});
+$('novanota').onclick=()=>abreNota(null);
+document.querySelectorAll('.fecha').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+for(const i of['dcard','dnota','dpes'])$(i).addEventListener('close',()=>aberto=null);
+
+async function salva(d,f){
+  const bs=d.querySelectorAll('button'),er=d.querySelector('.err');er.textContent='';bs.forEach(b=>b.disabled=true);
+  const s=d.querySelector('[type=submit]');s.textContent='Salvando…';
+  try{await f();d.close()}catch(e){er.textContent=e?.aviso||falha(e)}
+  s.textContent='Salvar';bs.forEach(b=>b.disabled=false);
+}
+$('fcard').addEventListener('submit',e=>{e.preventDefault();if(!aberto)return;const id=aberto.id;salva($('dcard'),async()=>{
+  const v=Object.fromEntries(FC.map(k=>[k,$('c-'+k).value.trim()])),old=id&&cards.find(c=>c.id===id);
+  if(!v.titulo)throw{aviso:'Escreva o nome do item.'};
+  v.est=lerValor(v.est);
+  const velhos=old?itens(old):[];
+  v.itens=v.itens.split('\n').map(t=>t.trim()).filter(Boolean).map(t=>({t,ok:!!velhos.find(x=>x.t===t)?.ok}));
+  if(!old||colOf(old)!==v.col)v.ordem=fim(v.col);
+  if(old&&v.col==='pronto'&&colOf(old)!=='pronto')v.antes=colOf(old);
+  if(id)await grava(()=>db.doc('itens/'+id).update(v));else{const r=db.collection('itens').doc();await grava(()=>r.set(v))}
+})});
+const lerValor=s=>{s=s.replace(/[^\d.,-]/g,'');if(!s)return null;if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');const v=Number(s);if(!isFinite(v)||v<0)throw{aviso:'Confira o valor. Exemplo: 89,90'};return Math.round(v*100)/100};
+async function reduz(f){
+  if(!f.type.startsWith('image/'))return f;
+  try{const u=URL.createObjectURL(f),im=new Image();im.src=u;await im.decode();const k=Math.min(1,1000/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=im.naturalWidth*k;c.height=im.naturalHeight*k;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);return await new Promise(r=>c.toBlob(b=>r(b||f),'image/jpeg',.7))}catch{throw{aviso:'Este aparelho não conseguiu abrir a foto. Tente em JPG ou PNG.'}}
+}
+const apaga=async i=>{if(assets&&idOk(i))try{await assets.delete(i)}catch{}};
+$('fnota').addEventListener('submit',e=>{e.preventDefault();if(!aberto)return;const id=aberto.id;salva($('dnota'),async()=>{
+  const v=Object.fromEntries(FN.map(k=>[k,$('n-'+k).value.trim()])),old=id&&notas.find(n=>n.id===id),f=$('n-foto').files[0];
+  if(!v.titulo)throw{aviso:'Escreva o que foi comprado.'};
+  v.valor=lerValor(v.valor);
+  if(!id){v.criado=Date.now();if(!v.data){const h=new Date;v.data=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,'0')).join('-')}}
+  if(f&&assets){const b=await reduz(f);let a;try{a=await assets.upload(b)}catch(x){throw{aviso:'A foto não foi enviada. '+(x?.message||'Tente de novo.')}}v.foto=a.id;v.pdf=b.type==='application/pdf'}
+  try{if(id)await grava(()=>db.doc('notas/'+id).update(v));else{const r=db.collection('notas').doc();await grava(()=>r.set(v))}}catch(x){if(v.foto)await apaga(v.foto);throw x}
+  if(v.foto&&old?.foto)await apaga(old.foto);
+})});
+document.querySelectorAll('.del').forEach(b=>b.onclick=()=>{
+  if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Confirmar exclusão';return}
+  if(!aberto)return;const{tipo,id}=aberto;salva(b.closest('dialog'),async()=>{const n=tipo==='n'&&notas.find(x=>x.id===id);await grava(()=>db.doc(T[tipo][2]+id).delete());if(n)await apaga(n.foto)});
+});
+$('lista').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const id=b.closest('.nota').dataset.id;if(b.dataset.a==='ed')return abreNota(id);$('dfoto').querySelector('img').src=notas.find(n=>n.id===id).foto;$('dfoto').showModal()});
+
+$('copiar').onclick=async()=>{
+  let t='*Churrasco de ano novo*\n';
+  for(const[k,nome]of COLS){const l=da(k);if(l.length)t+=`\n*${nome}*\n`+l.map(c=>`- ${c.titulo}${c.qtd?': '+c.qtd:''}${c.quem?` (${c.quem})`:''}${num(c.est)&&k!=='pronto'?`, cerca de ${real(c.est)}`:''}`).join('\n')+'\n'}
+  if(pessoas?.length){const f=pessoas.filter(p=>!p.pago);t+=`\n*Pagamentos*\n${pessoas.length-f.length} de ${pessoas.length} pagaram, ${real(pessoas.filter(p=>p.pago).reduce((s,p)=>s+(num(p.valor)?p.valor:0),0))} arrecadados.\n`+(f.length?`Falta: ${f.map(p=>p.nome).join(', ')}\n`:'')}
+  const p=(notas||[]).filter(n=>num(n.valor));
+  if(p.length)t+='\n*Notinhas*\n'+p.map(n=>`- ${n.titulo}: ${real(n.valor)}${n.quem?`, pago por ${n.quem}`:''}`).join('\n')+`\nTotal: ${real(p.reduce((s,n)=>s+n.valor,0))}\n`;
+  try{await navigator.clipboard.writeText(t);toast('Resumo copiado. É só colar no WhatsApp.')}catch{toast('Não foi possível copiar neste navegador.')}
+};
+
+/* rascunho sobrevive a uma atualização da página */
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({inl,a:[$('a-nome').value,$('a-valor').value],...(aberto?{...aberto,v:Object.fromEntries(T[aberto.tipo][1].map(k=>[k,$(aberto.tipo+'-'+k).value]))}:{})}));
+const volta=()=>{if(!pend||!cards||!notas||!listas||!pessoas||!edita)return;const p=pend;pend=null;if(p.a)[$('a-nome').value,$('a-valor').value]=p.a;if(p.inl)abreInl(p.inl.k,p.inl.v);if(!p.tipo)return;({c:abreCard,n:abreNota,p:abrePessoa})[p.tipo](p.id);if(aberto)for(const k in p.v)$(p.tipo+'-'+k).value=p.v[k]};
+if(hot?.ready)hot.ready(d=>{pend=d;volta()});else pend=hot?.data;
+
+(async()=>{
+  const semDados='Não foi possível abrir os itens. Confira se o arquivo dados.json está na mesma pasta e abra pelo endereço do site.';
+  const tempo=setTimeout(()=>{if(!cards)aviso('Está demorando para carregar. Se continuar assim, confira a conexão.')},10000);
+  try{
+    db=await window.claude?.use('db');
+    if(!db){clearTimeout(tempo);$('prog').textContent='';aviso(semDados);return}
+    const le=(nome,ok)=>db.collection(nome).onSnapshot(s=>{
+      if(s.metadata.fromCache&&s.empty)return;
+      ok(s.docs.map(d=>({...d.data(),id:d.id})));volta();
+    },()=>{clearTimeout(tempo);aviso(cards?'A conexão caiu. O quadro pode estar desatualizado; abra a página de novo.':semDados)});
+    le('listas',l=>{listas=l;montaCols();quadro()});
+    le('pessoas',l=>{pessoas=l;if(!$('a-valor').value)$('a-valor').value=String(l.at(-1)?.valor??COTA).replace('.',',');balanco();quadro()});
+    le('itens',l=>{clearTimeout(tempo);aviso('');cards=l;quadro()});
+    le('notas',l=>{notas=l;recibos()});
+    const[user,as]=await Promise.all([window.claude.use('user').catch(()=>null),window.claude.use('assets').catch(()=>null)]);
+    assets=as;let pode=null;try{pode=user?await user.can('data.write'):null}catch{}
+    edita=pode!==false;$('addp').hidden=$('novanota').hidden=!edita;quadro();recibos();volta();
+  }catch(e){clearTimeout(tempo);aviso(semDados)}
+})();
+}</script>
+</body></html>

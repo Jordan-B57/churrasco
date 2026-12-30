@@ -1,0 +1,395 @@
+{
+ "atualizado": 1798651103446,
+ "itens": {
+  "agua": {
+   "col": "comprar",
+   "est": 15,
+   "itens": [],
+   "obs": "Quantidade sugerida.",
+   "ordem": 8000,
+   "qtd": "4 garrafas de 1,5 L",
+   "quem": "",
+   "titulo": "Água"
+  },
+  "alguem1": {
+   "col": "alguem",
+   "itens": [],
+   "obs": "Ele vai fazer.",
+   "ordem": 1000,
+   "qtd": "",
+   "quem": "Irmão",
+   "titulo": "Pão de alho"
+  },
+  "comprar1": {
+   "col": "comprar",
+   "est": 130,
+   "itens": [],
+   "obs": "Alcatra ou contrafilé. Com linguiça, asa e panceta, fecha 4,5 kg para os 12.",
+   "ordem": 6000,
+   "qtd": "2 kg",
+   "quem": "",
+   "titulo": "Carne de boi"
+  },
+  "comprar2": {
+   "col": "comprar",
+   "est": 30,
+   "itens": [],
+   "obs": "",
+   "ordem": 5000,
+   "qtd": "1 kg",
+   "quem": "",
+   "titulo": "Miolo da asa"
+  },
+  "comprar3": {
+   "col": "comprar",
+   "est": 28,
+   "itens": [],
+   "obs": "",
+   "ordem": 4000,
+   "qtd": "1 kg",
+   "quem": "",
+   "titulo": "Linguiça toscana"
+  },
+  "comprar4": {
+   "col": "comprar",
+   "est": 7,
+   "itens": [],
+   "obs": "Quantidade sugerida para 12 pessoas.",
+   "ordem": 3000,
+   "qtd": "1 kg",
+   "quem": "",
+   "titulo": "Arroz"
+  },
+  "comprar5": {
+   "col": "comprar",
+   "est": 8,
+   "itens": [],
+   "obs": "Quantidade sugerida para 12 pessoas.",
+   "ordem": 2000,
+   "qtd": "500 g",
+   "quem": "",
+   "titulo": "Farofa"
+  },
+  "comprar6": {
+   "col": "comprar",
+   "est": 45,
+   "itens": [
+    {
+     "t": "8 tomates",
+     "ok": false
+    },
+    {
+     "t": "4 cebolas",
+     "ok": false
+    },
+    {
+     "t": "4 limões",
+     "ok": false
+    },
+    {
+     "t": "1 pimentão",
+     "ok": false
+    },
+    {
+     "t": "2 cabeças de alho",
+     "ok": false
+    },
+    {
+     "t": "2 maços de cheiro-verde",
+     "ok": false
+    },
+    {
+     "t": "Vinagre",
+     "ok": false
+    },
+    {
+     "t": "Azeite ou óleo",
+     "ok": false
+    }
+   ],
+   "obs": "Para o vinagrete, o arroz e as carnes.",
+   "ordem": 1000,
+   "qtd": "",
+   "quem": "",
+   "titulo": "Hortifruti e vinagrete"
+  },
+  "decidir2": {
+   "col": "comprar",
+   "est": 66,
+   "itens": [],
+   "obs": "Quantidade sugerida: 1 L por pessoa.",
+   "ordem": 7000,
+   "qtd": "6 garrafas de 2 L",
+   "quem": "",
+   "titulo": "Refrigerante"
+  },
+  "decidir3": {
+   "col": "comprar",
+   "est": 70,
+   "itens": [],
+   "obs": "Quantidade sugerida, com reserva até a virada. Confira se já tem em casa.",
+   "ordem": 10000,
+   "qtd": "10 kg",
+   "quem": "",
+   "titulo": "Carvão"
+  },
+  "gelo": {
+   "col": "comprar",
+   "est": 30,
+   "itens": [],
+   "obs": "Compre no dia.",
+   "ordem": 9000,
+   "qtd": "10 kg",
+   "quem": "",
+   "titulo": "Gelo"
+  },
+  "maispratos": {
+   "col": "comprar",
+   "est": 10,
+   "itens": [],
+   "obs": "Com os 30 que já tem, fecha 50.",
+   "ordem": 12000,
+   "qtd": "20",
+   "quem": "",
+   "titulo": "Mais pratos descartáveis"
+  },
+  "pronto1": {
+   "col": "pronto",
+   "itens": [],
+   "obs": "",
+   "ordem": 1000,
+   "qtd": "150",
+   "quem": "",
+   "titulo": "Copos descartáveis"
+  },
+  "pronto2": {
+   "col": "pronto",
+   "itens": [],
+   "obs": "",
+   "ordem": 2000,
+   "qtd": "30",
+   "quem": "",
+   "titulo": "Pratos descartáveis"
+  },
+  "pronto3": {
+   "col": "pronto",
+   "itens": [],
+   "obs": "",
+   "ordem": 3000,
+   "qtd": "50",
+   "quem": "",
+   "titulo": "Talheres descartáveis"
+  },
+  "pronto4": {
+   "col": "pronto",
+   "itens": [],
+   "obs": "",
+   "ordem": 4000,
+   "qtd": "400",
+   "quem": "",
+   "titulo": "Guardanapos"
+  },
+  "pronto5": {
+   "col": "pronto",
+   "itens": [],
+   "obs": "",
+   "ordem": 5000,
+   "qtd": "",
+   "quem": "",
+   "titulo": "Decoração e balões"
+  },
+  "sal": {
+   "col": "comprar",
+   "est": 6,
+   "itens": [],
+   "obs": "",
+   "ordem": 11000,
+   "qtd": "1 kg",
+   "quem": "",
+   "titulo": "Sal grosso"
+  },
+  "utilidades": {
+   "col": "comprar",
+   "est": 35,
+   "itens": [
+    {
+     "ok": false,
+     "t": "Acendedor e fósforo"
+    },
+    {
+     "ok": false,
+     "t": "Sacos de lixo"
+    },
+    {
+     "ok": false,
+     "t": "Papel-toalha"
+    },
+    {
+     "ok": false,
+     "t": "Papel-alumínio"
+    }
+   ],
+   "obs": "Confira o que já tem em casa.",
+   "ordem": 13000,
+   "qtd": "",
+   "quem": "",
+   "titulo": "Utilidades"
+  },
+  "panceta": {
+   "qtd": "500 g",
+   "quem": "",
+   "col": "comprar",
+   "obs": "",
+   "itens": [],
+   "titulo": "Panceta suína",
+   "ordem": 6200,
+   "est": 17
+  },
+  "frios": {
+   "qtd": "",
+   "quem": "",
+   "col": "comprar",
+   "obs": "É o primeiro corte se o dinheiro apertar.",
+   "itens": [
+    {
+     "t": "Azeitona verde, 300 g",
+     "ok": false
+    },
+    {
+     "t": "Cebola em conserva, 300 g",
+     "ok": false
+    },
+    {
+     "t": "Queijo mussarela, 400 g",
+     "ok": false
+    },
+    {
+     "t": "Mortadela fatiada, 300 g",
+     "ok": false
+    },
+    {
+     "t": "Amendoim torrado, 300 g",
+     "ok": false
+    },
+    {
+     "t": "Torradinhas ou biscoito salgado, 2 pacotes",
+     "ok": false
+    }
+   ],
+   "titulo": "Mesa de frios",
+   "ordem": 6400,
+   "est": 71
+  },
+  "temperos": {
+   "qtd": "",
+   "quem": "",
+   "col": "comprar",
+   "obs": "Confira se já tem em casa.",
+   "itens": [],
+   "titulo": "Sal e pimenta-do-reino",
+   "ordem": 11500,
+   "est": 8
+  }
+ },
+ "notas": {
+  "decoracao": {
+   "criado": 2,
+   "data": "",
+   "loja": "",
+   "quem": "",
+   "titulo": "Decoração e balões",
+   "valor": null
+  },
+  "descartaveis": {
+   "criado": 1,
+   "data": "",
+   "loja": "",
+   "quem": "",
+   "titulo": "Descartáveis",
+   "valor": null
+  },
+  "limpeza": {
+   "criado": 0,
+   "data": "",
+   "loja": "",
+   "quem": "",
+   "titulo": "Limpeza do lugar (gasto fixo)",
+   "valor": 250
+  }
+ },
+ "pessoas": {
+  "p01": {
+   "nome": "Davyd",
+   "ordem": 1,
+   "pago": true,
+   "valor": 90
+  },
+  "p02": {
+   "nome": "Wine",
+   "ordem": 2,
+   "pago": true,
+   "valor": 90
+  },
+  "p03": {
+   "nome": "Silvania",
+   "ordem": 3,
+   "pago": true,
+   "valor": 90
+  },
+  "p04": {
+   "nome": "Ailton",
+   "ordem": 4,
+   "pago": true,
+   "valor": 90
+  },
+  "p05": {
+   "nome": "Kêmilly",
+   "ordem": 5,
+   "pago": true,
+   "valor": 90
+  },
+  "p06": {
+   "nome": "Paulo",
+   "ordem": 6,
+   "pago": true,
+   "valor": 90
+  },
+  "p07": {
+   "nome": "Brendon",
+   "ordem": 7,
+   "pago": true,
+   "valor": 90
+  },
+  "p08": {
+   "nome": "Paula",
+   "ordem": 8,
+   "pago": true,
+   "valor": 90
+  },
+  "p09": {
+   "nome": "Carol",
+   "ordem": 9,
+   "pago": false,
+   "valor": 90
+  },
+  "p10": {
+   "nome": "José",
+   "ordem": 10,
+   "pago": true,
+   "valor": 90
+  },
+  "p11": {
+   "nome": "Weberlon",
+   "ordem": 11,
+   "pago": true,
+   "valor": 90
+  },
+  "p12": {
+   "nome": "Lara",
+   "ordem": 12,
+   "pago": true,
+   "valor": 90
+  }
+ },
+ "listas": {}
+}
